@@ -11,7 +11,7 @@ export const App = () => {
     setNum(num => (num > 0 ? num-1 : 0));
   }
   function reset() {
-    setNum(num => 0);
+    setNum(0);
   }
   return (
     <div className='w-full h-screen flex flex-col items-center justify-center'>
